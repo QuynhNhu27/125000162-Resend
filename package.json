@@ -1,0 +1,11 @@
+{
+  "name": "resend-local-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "audit:pages": "node scripts/audit.js"
+  },
+  "engines": { "node": ">=20" }
+}

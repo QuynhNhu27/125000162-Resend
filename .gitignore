@@ -1,0 +1,9 @@
+# Generated third-party snapshots. Rebuilt on demand.
+pages/
+public/
+node_modules/
+.env
+.env.*
+*.part
+*.log
+.DS_Store

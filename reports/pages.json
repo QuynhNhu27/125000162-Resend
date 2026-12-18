@@ -1,0 +1,4432 @@
+[
+  {
+    "path": "/",
+    "title": "Resend · Email for developers",
+    "sha256": "858145f89d4cd02a31929d907c3925b23de1078c39b7438e7545ac0e12a97a46"
+  },
+  {
+    "path": "/a16z",
+    "error": "not cached"
+  },
+  {
+    "path": "/about",
+    "title": "About · Resend",
+    "sha256": "27c02d94e2d6a8792c7df399270b2cd4b1c812f863bb54a7cf96fe7e7bfb546f"
+  },
+  {
+    "path": "/accel",
+    "error": "not cached"
+  },
+  {
+    "path": "/agent-skills",
+    "title": "Agent Skills · Resend",
+    "sha256": "7e76cfe889bf6b4ec562546188e01a2e6d3f34fe546c983ba69cda45973f136c"
+  },
+  {
+    "path": "/agents",
+    "title": "Email for agents · Resend",
+    "sha256": "d36c2852cd3655abbe0067ef2f1155d7d707ec7512f4582023706a0de89a0e93"
+  },
+  {
+    "path": "/alleycorp",
+    "error": "not cached"
+  },
+  {
+    "path": "/alliance",
+    "error": "not cached"
+  },
+  {
+    "path": "/antigravity",
+    "error": "not cached"
+  },
+  {
+    "path": "/anything",
+    "error": "not cached"
+  },
+  {
+    "path": "/appwrite",
+    "error": "not cached"
+  },
+  {
+    "path": "/astro",
+    "error": "not cached"
+  },
+  {
+    "path": "/auth0",
+    "error": "not cached"
+  },
+  {
+    "path": "/aws-lambda",
+    "error": "not cached"
+  },
+  {
+    "path": "/base44",
+    "error": "not cached"
+  },
+  {
+    "path": "/basecase",
+    "error": "not cached"
+  },
+  {
+    "path": "/better-auth",
+    "error": "not cached"
+  },
+  {
+    "path": "/bfcm",
+    "error": "not cached"
+  },
+  {
+    "path": "/bfcm/score",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog",
+    "title": "Blog · Resend",
+    "sha256": "2c6241f211204a66811bc65da9d0f07a874c0ee66d6c733fb8326570f0969d17"
+  },
+  {
+    "path": "/blog/1-million-users",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/3-million-to-make-email-safer",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/3-million-users",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/400-000-users-and-beyond",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/6-million-users",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/6-steps-to-improve-your-sender-reputation-score",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/6-tips-for-accessible-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/agent-experience",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/ai-email-editor",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/announcing-inboxes",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/announcing-resend-forge",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/apple-branded-mail",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/avoid-warmup-services",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/best-email-verification-apis",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/best-notification-infrastructure-services",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/broadcast-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/broadcast-schedule",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/dedicated-ips",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/deliverability-insights",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/design-email-for-humans-and-agents",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/design-engineering-an-x-component",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/dmarc-policy-modes",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/do-you-need-a-dedicated-ip",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/do-you-need-a-warmup-service",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/email-authentication-a-developers-guide",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/email-automation-for-openclaw-using-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/email-changes-coming-to-ios-18",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/email-changes-for-bimi",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/email-verification-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/engineering-a-vercel-chat-adapter",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/engineering-an-ai-app",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/engineering-idempotency-keys",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/first-ops-offsite",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/four-ways-to-hurt-your-sender-reputation",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/gdpr",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/gmail-and-yahoo-bulk-sending-requirements-for-2024",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/hacktoberfest-2025",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/headless-dashboard-initiative",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-dmarc-applies-to-subdomains",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-dub-uses-webhooks-to-power-features",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-email-works",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-gumroad-migrated-100m-emails-to-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-raycast-modernized-their-email-sending",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-replit-built-effortless-email-sending-features",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-add-one-click-unsubscribe",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-configure-supabase-to-send-emails-from-your-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-create-a-devtools-agent-skill",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-pick-a-startup-name",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-properly-get-email-consent",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-read-a-dmarc-report",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-send-emails-using-bun",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-validate-form-inputs",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-to-warm-up-a-new-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-vercel-uses-react-email-for-next-js-conf",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-we-run-hack-week",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/how-we-use-friction-logs-to-improve-the-product",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/improved-performance-for-tailwind-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/improving-time-to-inbox-in-asia",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/inbound-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/incident-report-for-february-15-2026",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/incident-report-for-february-21-2024",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/incident-report-for-january-10-2024",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/incident-report-for-november-18-2025",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-automations",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-custom-tracking-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-dmarc-analyzer",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-email-skills",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-light-mode",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-marketing-analytics",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-new-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-resend-for-nonprofits",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-templates",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-the-batch-emails-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-the-scale-plan",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/introducing-the-schedule-email-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/launch-week-1-wrap-up",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/launch-week-6-wrap-up",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/launch-week-behind-the-scenes",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/lessons-learned-from-growing-a-waitlist",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/manage-subscribers-using-resend-audiences",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/microsoft-bulk-sending-requirements-2025",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/migrating-our-email-api-to-go",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/multi-region",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/multiplayer-editor",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/multiple-teams",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/new-contacts-experience",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/new-domain-verification-experience",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/new-email-public-launch",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/new-features-in-2024",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/new-features-in-2025",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/new-free-tier",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/new-integrations",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/one-more-ai-thing",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/open-and-click-tracking",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/react-email-2",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/react-email-3",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/react-email-4",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/react-email-5",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/react-email-6",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/rebranding-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/reflections-on-my-first-resend-offsite",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-acquires-briefer",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-acquires-mergent",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-and-post-quantum-cryptography-for-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-cli-2",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-forward",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-forward-2026-recap",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-forward-3-wrap-up",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-forward-4-wrap-up",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-forward-5-wrap-up",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-forward-wrap-up",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-mcp-hackathon",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-named-to-redpoint-infra-red-100",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/resend-raises-3m-seed-round",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/send-marketing-emails-with-resend-broadcasts",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/series-a",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/soc-2",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/sunsetting-new-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/tailwind-with-react-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/the-fixer",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/the-future-of-email-verification",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/the-new-dmarc-is-here",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/top-10-email-deliverability-tips",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/unsubscribe-topics",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/vercel-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/webhooks",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-agnel-nieves",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-ahmed-tolba",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-alec-ventura",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-alexandre-cisneiros",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-allie-sperry",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-aneil-singh",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-anna-ward",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-anxhela-carciu",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-ben-anderson",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-brian-kerr",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-bruno-rubin",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-carolina-josephik",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-cassio-zen",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-chris-pennington",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-christina-martinez",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-danilo-campos",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-danilo-woznica",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-derich-pacheco",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-diel-duarte",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-erin-levine",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-evan-thibodeau",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-fabio-kubo",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-felipe-freitag",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-felipe-vilela",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-felipe-volpone",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-gabriel-miranda",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-gaby-garcia",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-giovana-yahiro",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-haison-ohara",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-isabella-aquino",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-isabella-riquetti",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-joao-melo",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-jp-valery",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-julia-zettel",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-keiana-hanson",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-kelsey-mills",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-kiersti-esparza",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-krithika-yetchina",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-laura-beatris",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-lucas-da-costa",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-lucas-motta",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-lucas-vieira",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-manoel-doamaral",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-mateus-resende",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-mateusz-wos",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-matt-gilbert",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-michael-vaz",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-nicolas-lopes",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-pauline-chin",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-pedro-gomes",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-pedro-ivo-hudson",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-phil-nash",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-rehan-van-der-merwe",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-roberto-braga",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-sarah-okeefe",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-slater-smith",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-tatira-andrade",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-trey-knowles",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-vitor-capretz",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-za-scalon",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/welcoming-zeh-fernandes",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/what-is-aprf",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/what-is-next-after-100-000-users",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/why-smtp-still-matters-today",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/why-you-should-embrace-promotions-tab-gmail",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/why-your-emails-are-going-to-spam",
+    "error": "not cached"
+  },
+  {
+    "path": "/blog/y-combinator",
+    "error": "not cached"
+  },
+  {
+    "path": "/bolt",
+    "error": "not cached"
+  },
+  {
+    "path": "/brand",
+    "title": "Brand kit · Resend",
+    "sha256": "24848707aa26c6cf9cb3252f29cb2fc7c3c09bfde7d22d61cc26b78caa8e5e97"
+  },
+  {
+    "path": "/careers",
+    "title": "Careers · Resend",
+    "sha256": "07239ccfe7b1c684dbbc4d68e12ad82bf18ea4234cfbb2390619d728d7c594c4"
+  },
+  {
+    "path": "/changelog",
+    "title": "Changelog · Resend",
+    "sha256": "598ef9696358c0ecb0b3f59540d11156145b0f082bd50ff1db76a2eb8bb1fa80"
+  },
+  {
+    "path": "/changelog/account-usage-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/activate-forge-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/adding-support-for-nextjs-14",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/advanced-tls-configuration",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/agent-plugins-standard",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/ai-catalog-mcp-server-card",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/announcing-the-dotnet-sdk",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/announcing-the-java-sdk",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/announcing-the-php-sdk",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/announcing-the-python-sdk",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/announcing-the-rust-sdk",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/api-key-insights",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/api-rate-limit",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/auth0-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/automatic-plain-text-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/batch-idempotency-keys",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/bulk-actions",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/cancel-broadcast-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/chart-component",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/claude-connector",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/cli",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/codex-plugin",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/compress-and-convert-images-in-the-editor",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/contact-update-by-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/create-and-send-broadcasts-via-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/csv-contacts-import",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/cursor-plugin",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/custom-email-headers",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/custom-return-path",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/custom-unsubscribe",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/data-privacy-framework-certification",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/deliverability-insights-ga",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/domain-claim",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/domain-verification-events",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/domains-search-and-filters",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/download-attachments",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/duplicate-automation-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/duplicate-broadcast-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/editor-emoji-picker",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/email-bounce-details",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/email-compatibility-checker",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/email-events-timeline",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/email-metrics-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/email-suppression-visibility",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/embed-images-using-cid",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/enhanced-metrics-dashboard",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/exports-as-csv-in-beta",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/exports-general-availability",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/extended-email-scheduling",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/feedback-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/get-contact-by-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/github-secret-scanner",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/global-agent",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/headless-webhook-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/idempotency-keys",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/identity-check-protection",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/improved-bounced-and-delivery-details",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/improved-dns-features",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/improved-logs-visibility",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/improved-overview-metrics",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/in-app-billing",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/in-app-docs",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/introducing-resends-openapi-spec",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/introducing-the-new-email-editor",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/keyboard-shortcut-visibility",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/laravel-cloud-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/link-checker",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/list-clicked-links-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/list-sent-emails-endpoint",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/logs-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/managing-webhooks-via-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/mcp",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/mentions-in-ai-chats",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/message-id-for-sent-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/multi-factor-authentication",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/multi-region-for-everyone",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-api-key-permissions",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-code-block-component",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-contact-webhooks",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-domain-webhooks",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-domains-workflow",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-editor-styles",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-section-component",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-social-links-component",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-x-twitter-component",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/new-youtube-component",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/oauth-client-id-metadata-document-support",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/oauth-support",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/official-n8n-node-for-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/open-graph-image-previews",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/pagination-for-list-endpoints",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/pay-as-you-go-pricing",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/python-sdk-2-0",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/python-sdk-async-support",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/remote-mcp-server",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/resend-adapter-vercel-chat-sdk",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/resend-claude-code-plugin",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/resend-mcp-supports-the-new-2026-07-28-spec",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/schedule-api-with-natural-language",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/sending-test-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/share-email-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/smtp-service",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/sso",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/stripe-projects-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/supabase-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/suppression-list-support",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/table-component",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/tags-for-batch-and-scheduled-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/team-mfa-enforcement",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/template-folders",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/three-domains-on-the-free-tier",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/trufflehog-secrets-revocation-program",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/update-api-key-name",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/update-click-open-tracking-via-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/update-segment-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/v0-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/vercel-marketplace-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/webhook-event-visibility",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/webhooks-ingester",
+    "error": "not cached"
+  },
+  {
+    "path": "/changelog/zapier-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/claude",
+    "error": "not cached"
+  },
+  {
+    "path": "/claude-code",
+    "title": "Send emails with Claude Code · Resend",
+    "sha256": "61f0c353c0d09c54d8b183ecd3669bd63bc7fdd3253b8ed256b335250ee3f73a"
+  },
+  {
+    "path": "/cloudflare",
+    "error": "not cached"
+  },
+  {
+    "path": "/clubs",
+    "title": "Clubs · Resend",
+    "sha256": "f47368e178761c01c11fcc23cfd9629ca35298e0ea99a1883a5e3d9f5b2d8300"
+  },
+  {
+    "path": "/clubs/books",
+    "error": "not cached"
+  },
+  {
+    "path": "/clubs/coffee",
+    "error": "not cached"
+  },
+  {
+    "path": "/clubs/cooking",
+    "error": "not cached"
+  },
+  {
+    "path": "/clubs/games",
+    "error": "not cached"
+  },
+  {
+    "path": "/clubs/keebs",
+    "error": "not cached"
+  },
+  {
+    "path": "/clubs/running",
+    "error": "not cached"
+  },
+  {
+    "path": "/codex",
+    "title": "Send emails with Codex · Resend",
+    "sha256": "ebd16260b047d071c21965d880b3cf4f7020a9dfee4daf09f5091f884b7dc7de"
+  },
+  {
+    "path": "/convex",
+    "error": "not cached"
+  },
+  {
+    "path": "/cursor",
+    "title": "Send emails with Cursor · Resend",
+    "sha256": "cf6fe200851b4f6dce041747cf96308fc9d7273913d891520611bab9fad0f266"
+  },
+  {
+    "path": "/customers",
+    "title": "Customers · Resend",
+    "sha256": "59c3dfe6cf7d71cdc3b68c34da06afcb6b060246e4f1d84b53ae042277b01ddd"
+  },
+  {
+    "path": "/customers/airgoods",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/anghami",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/basedash",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/basehub",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/better-auth",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/braintrust",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/charm",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/convex",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/datafast",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/directual",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/documenso",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/dub",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/featured",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/firecrawl",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/gumroad",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/guruhotel",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/hike-medical",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/inngest",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/leap",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/lennys-newsletter",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/liveblocks",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/mage",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/midday",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/mintlify",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/mrbeast",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/navattic",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/nuxt",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/paper",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/papermark",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/payload",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/pokedoku",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/polar",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/profound",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/raycast",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/replit",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/roame",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/runable",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/sfcompute",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/shepherd",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/slash",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/sorce",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/stack-ai",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/tailwind",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/theya",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/thieve",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/tripsy",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/turso",
+    "error": "not cached"
+  },
+  {
+    "path": "/customers/unkey",
+    "error": "not cached"
+  },
+  {
+    "path": "/deno",
+    "error": "not cached"
+  },
+  {
+    "path": "/devin",
+    "error": "not cached"
+  },
+  {
+    "path": "/django",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/add-a-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/agent-email-inbox-skill",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/ai-onboarding",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/anything-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/api-keys/create-api-key",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/api-keys/delete-api-key",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/api-keys/list-api-keys",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/api-keys/update-api-key",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/cancel-automation-run",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/create-automation",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/delete-automation",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/duplicate-automation",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/get-automation",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/get-automation-run",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/list-automation-runs",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/list-automations",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/retry-automation-run",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/stop-automation",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/automations/update-automation",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/cancel-broadcast",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/create-broadcast",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/delete-broadcast",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/duplicate-broadcast",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/get-broadcast",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/list-broadcast-clicked-links",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/list-broadcast-recipients",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/list-broadcasts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/send-broadcast",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/broadcasts/update-broadcast",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contact-properties/create-contact-property",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contact-properties/delete-contact-property",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contact-properties/get-contact-property",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contact-properties/list-contact-properties",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contact-properties/update-contact-property",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/add-contact-to-segment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/create-contact",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/create-contact-import",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/delete-contact",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/delete-contact-segment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/get-contact",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/get-contact-import",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/get-contact-topics",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/list-contact-imports",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/list-contact-segments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/list-contacts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/update-contact",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/contacts/update-contact-topics",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/claim-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/create-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/delete-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/enable-forge",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/get-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/get-domain-claim",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/get-domain-connect-link",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/list-domains",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/update-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/verify-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/domains/verify-domain-claim",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/cancel-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/get-metrics",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/list-email-attachments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/list-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/list-received-email-attachments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/list-received-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/retrieve-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/retrieve-email-attachment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/retrieve-received-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/retrieve-received-email-attachment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/send-batch-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/send-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/share-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/emails/update-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/errors",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/events/create-event",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/events/delete-event",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/events/get-event",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/events/list-events",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/events/send-event",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/events/update-event",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/feedback/submit-feedback",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/add-thread-labels",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/create-draft",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/create-inbox",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/create-label",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/delete-draft",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/delete-inbox",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/delete-label",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/delete-thread",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/forward-thread-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/get-agent",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/get-draft",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/get-inbox",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/get-thread",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/get-thread-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/list-drafts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/list-inboxes",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/list-labels",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/list-thread-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/list-threads",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/remove-thread-label",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/reply-thread-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/search-threads",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/send-draft",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/set-thread-labels",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/update-agent",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/update-draft",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/update-inbox",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/update-label",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/inboxes/update-thread",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/logs/list-logs",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/logs/retrieve-log",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/oauth/authorize",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/oauth/list-grants",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/oauth/register",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/oauth/revoke",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/oauth/revoke-grant",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/oauth/token",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/pagination",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/rate-limit",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/segments/create-segment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/segments/delete-segment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/segments/get-segment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/segments/get-segment-metrics",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/segments/list-segment-contacts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/segments/list-segments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/segments/update-segment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/suppressions/add-batch-suppressions",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/suppressions/add-suppression",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/suppressions/get-suppression",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/suppressions/list-suppressions",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/suppressions/remove-batch-suppressions",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/suppressions/remove-suppression",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/templates/create-template",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/templates/delete-template",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/templates/duplicate-template",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/templates/get-template",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/templates/list-templates",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/templates/publish-template",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/templates/update-template",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/topics/create-topic",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/topics/delete-topic",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/topics/get-topic",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/topics/list-topics",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/topics/update-topic",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/create-webhook",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/delete-webhook",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/get-event",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/get-webhook",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/list-event-attempts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/list-events",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/list-webhooks",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/replay-event",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/rotate-signing-secret",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-reference/webhooks/update-webhook",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/api-vs-sdk",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/appwrite-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/base44-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/bolt-new-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/chat-sdk",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/chat-sdk-attachments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/chat-sdk-card-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/chat-sdk-proactive-outreach",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/cli",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/cli-agents",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/cli-quickstart",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/create-an-api-key",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/api-keys/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/add-to-segment",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/condition",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/connections",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/contact-delete",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/contact-update",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/create-automation",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/custom-events",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/delay",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/runs",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/send-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/skip-repeats",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/steps",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/trigger",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/automations/wait-for-event",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/broadcasts/editor",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/broadcasts/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/broadcasts/manage-broadcasts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/broadcasts/performance-tracking",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/broadcasts/send-broadcast-with-api",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/contacts/add-contacts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/contacts/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/contacts/manage-contacts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/contacts/manage-segments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/contacts/manage-topics",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/contacts/managing-unsubscribe-list",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/contacts/migrating-from-audiences-to-segments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/contacts/properties",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/bimi",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/claim",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/custom-return-path",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/dmarc",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/manage-domains",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/regions",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/tls",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/domains/tracking",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/add-unsubscribe-to-transactional-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/attachments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/batch-sending",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/custom-headers",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/deliverability-insights",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/email-bounces",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/email-suppressions",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/embed-inline-images",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/idempotency-keys",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/manage-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/schedule-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/send-test-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/emails/tags",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/inboxes/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/logs/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/receiving/attachments",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/receiving/create-receiving-webhook",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/receiving/custom-domains",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/receiving/forward-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/receiving/get-email-content",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/receiving/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/receiving/manage-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/receiving/reply-to-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/settings/billing",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/settings/profile",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/settings/sso",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/settings/team",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/settings/unsubscribe-page",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/templates/create-template",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/templates/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/templates/template-editor",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/templates/template-variables",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dashboard/templates/version-history",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/dmarc-analyzer",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/email-best-practices-skill",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/email-types",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/examples",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/forge",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/account/can-i-merge-accounts-or-teams",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/account/how-to-recover-access-to-a-team",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/account/locked-out-by-mfa",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/attio-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/build-with-resend-and-firecrawl-alexandria",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/building-a-resend-oauth-client",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/devin",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/cloudflare",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/dreamhost",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/gandi",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/godaddy",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/hetzner",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/hostinger",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/ionos",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/namecheap",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/porkbun",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/route53",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/squarespace",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/strato",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/dns/vercel",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/inboxes/agent",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/inboxes/build-a-support-inbox",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/inboxes/create-inboxes",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/inboxes/drafts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/inboxes/labels",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/inboxes/manage-inboxes",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/inboxes/threads",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/laravel-cloud-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/neon-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/paper",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/stripe-projects-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/trmnl-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/guides/vercel-marketplace-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/integrations",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/introduction",
+    "title": "Introduction - Resend",
+    "sha256": "3c9b62251aded103663fdd34c07f7a411705b8dc5354c0df45e740ddd52ad75d"
+  },
+  {
+    "path": "/docs/knowledge-base/403-error-domain-mismatch",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/403-error-resend-dev-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/account-quotas-and-limits",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/do-i-need-2048-dkim",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/does-resend-approve-use-cases",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/does-resend-require-production-approval",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/domain-already-registered",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/downloading-documents",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/embed-react-email-editor",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/end-to-end-testing-with-playwright",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/eve",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/forward-emails-with-resend-inbound",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/getting-started-with-resend-and-supabase",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-can-i-add-mfa",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-can-i-change-my-email-address",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-can-i-delete-my-resend-account",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-can-i-receive-emails-with-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-do-I-create-an-email-address-or-sender-in-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-do-dedicated-ips-work",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-do-i-avoid-conflicting-with-my-mx-records",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-do-i-cancel-a-broadcast",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-do-i-ensure-sensitive-data-isnt-stored-on-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-do-i-fix-cors-issues",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-do-i-maximize-deliverability-for-supabase-auth-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-to-add-more-domains",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-to-collect-a-har-log",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-to-handle-a-leaked-api-key",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/how-to-handle-api-keys",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/n8n-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/setting-up-resend-for-multi-tenants",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/should-i-add-an-unsubscribe-link",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/template-emails-with-react-email",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/what-attachment-types-are-not-supported",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/what-email-addresses-to-use-for-testing",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/what-if-my-domain-is-not-verifying",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/what-is-resend-pricing",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/what-sending-feature-to-use",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/whats-the-difference-between-opportunistic-tls-vs-enforced-tls",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/why-are-my-emails-landing-on-the-suppression-list",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/knowledge-base/why-use-topics",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/leap-new-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/lovable-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/mcp-server",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/openclaw-guide",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/react-email-skill",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/replit-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/resend-skill",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/sdks",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-astro",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-auth0",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-aws-lambda",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-axum",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-better-auth",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-bun",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-cloudflare-workers",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-customer-io-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-deno-deploy",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-django",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-django-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-dotnet",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-elixir",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-encore-go",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-encore-ts",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-express",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-fastapi",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-flask",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-go",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-hono",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-java",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-laravel",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-laravel-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-liferay-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-metabase-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-neon-functions",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-neon-managed-better-auth-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-nextauth-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-nextjs",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-nodejs",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-nodemailer-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-nuxt",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-phoenix",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-php",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-phpmailer-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-python",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-rails",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-rails-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-railway",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-redwoodjs",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-remix",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-retool-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-ruby",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-rust",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-sinatra",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-supabase-edge-functions",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-supabase-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-sveltekit",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-symfony",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-tanstack-start",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-vercel-functions",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/send-with-wordpress-smtp",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/v0-integration",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/contacts/created",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/contacts/deleted",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/contacts/topics-updated",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/contacts/updated",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/create-webhook",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/domains/created",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/domains/deleted",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/domains/updated",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/bounced",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/clicked",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/complained",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/delivered",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/delivery-delayed",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/failed",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/opened",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/received",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/scheduled",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/sent",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/emails/suppressed",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/event-types",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/how-to-store-webhooks-data",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/created",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/deleted",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/draft-created",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/draft-deleted",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/draft-sent",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/draft-updated",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/email-received",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/email-sent",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/thread-assigned",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/thread-created",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/thread-folder-updated",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/thread-labels-updated",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/thread-unassigned",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/inboxes/updated",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/ingester",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/introduction",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/retries-and-replays",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/suppressions/added",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/suppressions/removed",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/topics/created",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/topics/deleted",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/topics/updated",
+    "error": "not cached"
+  },
+  {
+    "path": "/docs/webhooks/verify-webhooks-requests",
+    "error": "not cached"
+  },
+  {
+    "path": "/dotnet",
+    "error": "not cached"
+  },
+  {
+    "path": "/elixir",
+    "error": "not cached"
+  },
+  {
+    "path": "/enterprise",
+    "title": "Enterprise · Resend",
+    "sha256": "8d1a62c784f629bbbb22481ae59622bbb8ccfc71d7e285b74f886abc8496cfc8"
+  },
+  {
+    "path": "/events",
+    "title": "Events · Resend",
+    "sha256": "e12855581dd4cbf3a0173a18089ac723c9e5f4e5187fbb2b7881a96e57298a47"
+  },
+  {
+    "path": "/events/front-in-floripa-2026",
+    "error": "not cached"
+  },
+  {
+    "path": "/express",
+    "error": "not cached"
+  },
+  {
+    "path": "/fastapi",
+    "error": "not cached"
+  },
+  {
+    "path": "/features/audiences",
+    "title": "Audiences · Manage contacts easily · Resend",
+    "sha256": "b3633dfe590fc588ea7c3ab8372113f60c251dbebd6905ceefe912b0a423c603"
+  },
+  {
+    "path": "/features/automations",
+    "title": "Automations · Build event-driven email flows · Resend",
+    "sha256": "07ab4f44ec3bcdab2d2cec5c122cb7c94ed11f34d0152f5e5b510ada8d4905a3"
+  },
+  {
+    "path": "/features/broadcasts",
+    "title": "Broadcasts · Send emails without code · Resend",
+    "sha256": "a27cbf2d0ad77de02ab26ebf8f473698b5ad2f381752f66c1fae6446ee33cea6"
+  },
+  {
+    "path": "/features/cli",
+    "title": "CLI · Terminal tools for email workflows · Resend",
+    "sha256": "0699f53c014d974f333080cb994a5241f7a2f4a1a828716159e6c310c0b4be6f"
+  },
+  {
+    "path": "/features/dedicated-ips",
+    "title": "Dedicated IPs · Fully managed · Resend",
+    "sha256": "416812b6029c4cd8bd40661c8c7b8b4f04cea10d4b38514819a3d88ea30f7490"
+  },
+  {
+    "path": "/features/email-api",
+    "title": "Email API for developers · Resend",
+    "sha256": "5ec2dc17c9376a68be764830990c6688cd90e594c70888724de31151d3928061"
+  },
+  {
+    "path": "/features/forge",
+    "title": "Resend Forge · End-to-end sending infrastructure · Resend",
+    "sha256": "0abbc8628708fd7705208aa5433de8c82218f2bfa952251d9663af69ca29ff45"
+  },
+  {
+    "path": "/features/inbound",
+    "title": "Inbound · Receive emails with Resend · Resend",
+    "sha256": "788117bc60c4fda8aeca851e71305871a6277392e6b4ce9df33b3cd86c912eda"
+  },
+  {
+    "path": "/features/smtp-service",
+    "title": "SMTP Service · Fast and reliable · Resend",
+    "sha256": "c1f5d9babe99297ecbfc94463cf53c73e2a27c09587a784cb71f0923ccfa9ebe"
+  },
+  {
+    "path": "/features/templates",
+    "title": "Dynamic Email Templates · Personalize emails for your recipients · Resend",
+    "sha256": "c359459efa654e558b788ff417ff5e97456b4f9c3a5dec0a5955e3a3561b7d11"
+  },
+  {
+    "path": "/features/webhooks",
+    "title": "Webhooks · Receive real-time notifications · Resend",
+    "sha256": "c136cad8fc05d5b013da575505103ccacca3950a54a0e786374ccbf991cba261"
+  },
+  {
+    "path": "/fly-io",
+    "error": "not cached"
+  },
+  {
+    "path": "/forward",
+    "error": "not cached"
+  },
+  {
+    "path": "/forward/agenda",
+    "error": "not cached"
+  },
+  {
+    "path": "/forward/avatar",
+    "error": "not cached"
+  },
+  {
+    "path": "/forward/confirm",
+    "error": "not cached"
+  },
+  {
+    "path": "/forward/faq",
+    "error": "not cached"
+  },
+  {
+    "path": "/forward/gallery",
+    "error": "not cached"
+  },
+  {
+    "path": "/founders-inc",
+    "error": "not cached"
+  },
+  {
+    "path": "/gemini",
+    "title": "Send emails with Gemini · Resend",
+    "sha256": "df6fc95e310f8c95df75e601b69d4a39cb99fc84dd2ba90b68aa9828dca4f310"
+  },
+  {
+    "path": "/github-copilot",
+    "error": "not cached"
+  },
+  {
+    "path": "/go",
+    "error": "not cached"
+  },
+  {
+    "path": "/grokbot",
+    "title": "Send emails with Grok Bot · Resend",
+    "sha256": "2aaab825662ae2eb27cd010f456e058a161e0a0402b40be658233f4263f7b613"
+  },
+  {
+    "path": "/guides",
+    "title": "Guides · Resend",
+    "sha256": "d878743a626f507145058fa63cbd1d5d6509373837d07c4f364fd3b77d942339"
+  },
+  {
+    "path": "/guides/email",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/apple-branded-mail",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/custom-domain-email-without-mailbox",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/apple-private-relay-bounces",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/avoid-gmail-spam-folder",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/avoid-icloud-spam-folder",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/avoid-outlook-spam-folder",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/avoid-yahoo-spam-folder",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/delivered-but-not-received",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/list-hygiene",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/warm-up",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/deliverability/why-emails-go-to-spam",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/email-consent",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/new-domain-emails-going-to-spam",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/plan-onboarding-email-program",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/prepare-sending-for-black-friday",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/send-newsletter-from-your-own-domain",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/send-with-an-avatar",
+    "error": "not cached"
+  },
+  {
+    "path": "/guides/email/users-never-got-login-code",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook",
+    "title": "Handbook · Resend",
+    "sha256": "c425da8a063f7a8fac8403b9aae03b1b3e4abef0dc0218bff8d972e954a1f3b4"
+  },
+  {
+    "path": "/handbook/company/how-dogfooding-shapes-our-product",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/how-to-facilitate-a-project",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/how-we-bring-innovation-through-experiments",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/how-we-got-here",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/how-we-make-money",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/how-we-talk-to-each-other",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/how-we-use-ai",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/what-are-our-rituals",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/what-inspires-us",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/what-we-believe",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/company/why-we-exist",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/design/how-to-work-with-design-team",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/design/how-we-think-about-design",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/design/what-are-our-brand-guidelines",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/design/what-is-our-design-process",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/design/whats-the-role-of-design-at-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-approach-ci-cd",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-handle-incidents",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-handle-on-call-rotations",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-handle-post-incident-reviews",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-handle-pull-requests",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-plan-our-cycles",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-separate-deployments-from-releases",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-ship-new-features",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/how-we-use-rfcs",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/engineering/what-is-our-tech-stack",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/how-we-approach-marketing",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/how-we-approach-social",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/how-we-keep-momentum",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/how-we-think-about-events",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/how-we-think-about-our-website",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/how-we-think-about-swag",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/how-we-think-about-youtube",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/how-we-write-customer-stories",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/what-are-the-most-common-use-cases",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/marketing/what-is-our-brands-voice-and-tone",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-the-onboarding-works",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-to-give-feedback",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-to-lead-a-brainstorm",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-to-spend-money",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-to-take-time-off",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-we-eat",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-we-hire-great-people",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-we-meet-as-leaders",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-we-recognize-peers",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-we-think-about-remote-work",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-we-think-about-titles",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/how-we-work",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/what-are-the-benefits",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/what-is-the-role-of-managers",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/what-is-the-role-of-squad-leads",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/what-is-the-travel-policy",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/whats-the-hiring-process",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/people/why-we-have-a-meeting-free-day",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/sales/how-to-expand-upsell-and-cross-sell",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/sales/how-we-think-about-buyer-experience",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/sales/what-is-our-sales-philosophy",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/sales/what-is-our-sales-stack",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/sales/what-is-the-role-of-sales-at-resend",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/success/how-we-evolve-our-knowledge-base",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/success/how-we-help-users",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/success/how-we-receive-feedback",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/success/how-we-scale-support",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/success/what-is-our-philosophy-for-anti-abuse",
+    "error": "not cached"
+  },
+  {
+    "path": "/handbook/success/what-is-our-vision-for-exceptional-support",
+    "error": "not cached"
+  },
+  {
+    "path": "/hermes",
+    "error": "not cached"
+  },
+  {
+    "path": "/home",
+    "title": "Resend · Email for developers",
+    "sha256": "8066cba45910e86db1aac22f0ee3a1dc79479057e614046939c26a6ee616cb56"
+  },
+  {
+    "path": "/hono",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans",
+    "title": "Humans · Resend",
+    "sha256": "293355175a31a7c6c7b4f3b8e3e9e68408721eba15731cfe72d60009e6fdda48"
+  },
+  {
+    "path": "/humans/agnel-nieves",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/ahmed-tolba",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/alec-ventura",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/alexandre-cisneiros",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/allie-sperry",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/aneil-singh",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/anna-ward",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/anxhela-carciu",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/ben-anderson",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/brian-kerr",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/bruno-rubin",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/bu-kinoshita",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/carolina-josephik",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/caroline-moreschi",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/cassio-zen",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/chris-pennington",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/christina-martinez",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/danilo-campos",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/danilo-woznica",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/derich-pacheco",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/diel-duarte",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/erin-levine",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/evan-thibodeau",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/fabio-kubo",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/felipe-freitag",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/felipe-vilela",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/felipe-volpone",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/gabriel-miranda",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/gaby-garcia",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/giovana-yahiro",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/isabella-aquino",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/isabella-riquetti",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/james-martinez",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/joao-melo",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/jonni-lundy",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/jp-valery",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/julia-zettel",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/keiana-hanson",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/kelsey-mills",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/kiersti-esparza",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/krithika-yetchina",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/laura-beatris",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/lucas-costa",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/lucas-motta",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/lucas-vieira",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/manoel-do-amaral",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/mateus-resende",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/mateusz-wos",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/matt-gilbert",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/michael-vaz",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/nicolas-lopes",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/pauline-chin",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/pedro-gomes",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/pedro-ivo-hudson",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/phil-nash",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/rehan-van-der-merwe",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/roberto-braga",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/sarah-okeefe",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/slater-smith",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/tatira-andrade",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/trey-knowles",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/vitor-capretz",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/za-scalon",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/zeh-fernandes",
+    "error": "not cached"
+  },
+  {
+    "path": "/humans/zeno-rocha",
+    "error": "not cached"
+  },
+  {
+    "path": "/insiders",
+    "title": "Insiders · Resend",
+    "sha256": "60c9c7b77a1597dbea0503cba9d07ab646a7142713f39c5b0188451afe6379b5"
+  },
+  {
+    "path": "/java",
+    "error": "not cached"
+  },
+  {
+    "path": "/laravel",
+    "error": "not cached"
+  },
+  {
+    "path": "/laravel-cloud",
+    "error": "not cached"
+  },
+  {
+    "path": "/launch-weeks/2",
+    "error": "not cached"
+  },
+  {
+    "path": "/launch-weeks/3",
+    "error": "not cached"
+  },
+  {
+    "path": "/launch-weeks/4",
+    "error": "not cached"
+  },
+  {
+    "path": "/launch-weeks/5",
+    "error": "not cached"
+  },
+  {
+    "path": "/launch-weeks/6",
+    "error": "not cached"
+  },
+  {
+    "path": "/launch-weeks/6/teaser",
+    "error": "not cached"
+  },
+  {
+    "path": "/launch-weeks/6/teaser/confirm",
+    "error": "not cached"
+  },
+  {
+    "path": "/legal",
+    "title": "Legal · Resend",
+    "sha256": "59c985d1bb9d03bc16d5bac419c2c3e900970b9417b000e2a7529ea3bb5cc321"
+  },
+  {
+    "path": "/legal/acceptable-use",
+    "error": "not cached"
+  },
+  {
+    "path": "/legal/cookie-policy",
+    "error": "not cached"
+  },
+  {
+    "path": "/legal/dpa",
+    "error": "not cached"
+  },
+  {
+    "path": "/legal/enterprise-terms",
+    "error": "not cached"
+  },
+  {
+    "path": "/legal/privacy-policy",
+    "error": "not cached"
+  },
+  {
+    "path": "/legal/subprocessors",
+    "error": "not cached"
+  },
+  {
+    "path": "/legal/terms-of-service",
+    "error": "not cached"
+  },
+  {
+    "path": "/lennys-product-pass",
+    "error": "not cached"
+  },
+  {
+    "path": "/lovable",
+    "error": "not cached"
+  },
+  {
+    "path": "/mcp",
+    "title": "Send emails with MCP (Model Context Protocol) · Resend",
+    "sha256": "664f0272b1922d7bf49a354c8c6e3a6943e34ad1a3a463bf00170ec3c9055485"
+  },
+  {
+    "path": "/migrate",
+    "title": "Migration Guides · Resend",
+    "sha256": "ccef4b85493453512cd6aacacc3ef4ad00e469330b9747edadd11f743d2840eb"
+  },
+  {
+    "path": "/migrate/customer-io",
+    "error": "not cached"
+  },
+  {
+    "path": "/migrate/mailchimp",
+    "error": "not cached"
+  },
+  {
+    "path": "/migrate/mailgun",
+    "error": "not cached"
+  },
+  {
+    "path": "/migrate/postmark",
+    "error": "not cached"
+  },
+  {
+    "path": "/migrate/sendgrid",
+    "error": "not cached"
+  },
+  {
+    "path": "/n8n",
+    "error": "not cached"
+  },
+  {
+    "path": "/neon",
+    "error": "not cached"
+  },
+  {
+    "path": "/nextjs",
+    "error": "not cached"
+  },
+  {
+    "path": "/nodejs",
+    "error": "not cached"
+  },
+  {
+    "path": "/nonprofits",
+    "error": "not cached"
+  },
+  {
+    "path": "/nonprofits/apply",
+    "error": "not cached"
+  },
+  {
+    "path": "/nuxt",
+    "error": "not cached"
+  },
+  {
+    "path": "/offsites",
+    "error": "not cached"
+  },
+  {
+    "path": "/open-source",
+    "title": "Open Source · Resend",
+    "sha256": "eb3628d85cfb4419c0c374ef9796e3d54084da7f989891bbbbc377830da6264c"
+  },
+  {
+    "path": "/openclaw",
+    "error": "not cached"
+  },
+  {
+    "path": "/opencode",
+    "error": "not cached"
+  },
+  {
+    "path": "/philosophy",
+    "title": "Philosophy · Resend",
+    "sha256": "89bf0bd8ff96b434666a596ee8398c58a1d4920f1acc21549f2d4ac29e5c41c4"
+  },
+  {
+    "path": "/php",
+    "error": "not cached"
+  },
+  {
+    "path": "/pricing",
+    "title": "Pricing · Resend",
+    "sha256": "5fe1a77ce12b0d8775e6721602981c91f88951a4f73ae290cee8d6678e663d65"
+  },
+  {
+    "path": "/products/inboxes",
+    "title": "Inboxes · The inbox for agents · Resend",
+    "sha256": "dd70476e1abd22243c3b1a9f433591c01f1b80f2ab771599e66b7e4a989a2396"
+  },
+  {
+    "path": "/products/marketing-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/products/transactional-emails",
+    "error": "not cached"
+  },
+  {
+    "path": "/python",
+    "error": "not cached"
+  },
+  {
+    "path": "/rails",
+    "error": "not cached"
+  },
+  {
+    "path": "/railway",
+    "error": "not cached"
+  },
+  {
+    "path": "/remix",
+    "error": "not cached"
+  },
+  {
+    "path": "/replit",
+    "error": "not cached"
+  },
+  {
+    "path": "/request-dedicated-ip",
+    "error": "not cached"
+  },
+  {
+    "path": "/ruby",
+    "error": "not cached"
+  },
+  {
+    "path": "/rust",
+    "error": "not cached"
+  },
+  {
+    "path": "/savour",
+    "error": "not cached"
+  },
+  {
+    "path": "/savour/confirm",
+    "error": "not cached"
+  },
+  {
+    "path": "/security",
+    "title": "Security · Resend",
+    "sha256": "1b7d50a81c997d3ea9d60c3118af887433cfd1d40ace03f1b114f5efde55640a"
+  },
+  {
+    "path": "/security/gdpr",
+    "title": "GDPR · Resend",
+    "sha256": "ebf299f9bf5c5f42c532f9ff32b5ff1498f5044443fd5fea8864725e0f73cce5"
+  },
+  {
+    "path": "/security/responsible-disclosure",
+    "error": "not cached"
+  },
+  {
+    "path": "/security/soc-2",
+    "title": "SOC 2 · Resend",
+    "sha256": "5b3445fbb71c893c71d70372d9c6c323b7f7ac83a67ec11fce445b64fbd061f1"
+  },
+  {
+    "path": "/sequoia",
+    "error": "not cached"
+  },
+  {
+    "path": "/shop",
+    "error": "not cached"
+  },
+  {
+    "path": "/south-park-commons",
+    "error": "not cached"
+  },
+  {
+    "path": "/startx",
+    "error": "not cached"
+  },
+  {
+    "path": "/stats",
+    "error": "not cached"
+  },
+  {
+    "path": "/stripe-projects",
+    "error": "not cached"
+  },
+  {
+    "path": "/subscribe/confirm",
+    "error": "not cached"
+  },
+  {
+    "path": "/supabase",
+    "error": "not cached"
+  },
+  {
+    "path": "/support",
+    "title": "Support · Resend",
+    "sha256": "37d1bdb835af4fa26ba0d32e3bc85a592a5e07c6b41091ede3229e89119132f4"
+  },
+  {
+    "path": "/svangel",
+    "error": "not cached"
+  },
+  {
+    "path": "/sveltekit",
+    "error": "not cached"
+  },
+  {
+    "path": "/symfony",
+    "error": "not cached"
+  },
+  {
+    "path": "/tanstack-start",
+    "error": "not cached"
+  },
+  {
+    "path": "/tinyseed",
+    "error": "not cached"
+  },
+  {
+    "path": "/v0",
+    "error": "not cached"
+  },
+  {
+    "path": "/vercel",
+    "error": "not cached"
+  },
+  {
+    "path": "/vercel-oss-starter-pack",
+    "error": "not cached"
+  },
+  {
+    "path": "/wallpapers",
+    "title": "Wallpapers · Resend",
+    "sha256": "4ad9b588bd799caf4926536181a7bb36b89eadd28774699f5d0062194fa51be9"
+  },
+  {
+    "path": "/warp",
+    "error": "not cached"
+  },
+  {
+    "path": "/workos",
+    "error": "not cached"
+  },
+  {
+    "path": "/yc",
+    "error": "not cached"
+  },
+  {
+    "path": "/zed",
+    "error": "not cached"
+  }
+]
